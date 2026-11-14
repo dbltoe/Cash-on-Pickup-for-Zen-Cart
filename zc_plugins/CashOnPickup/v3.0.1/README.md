@@ -1,6 +1,6 @@
 # Cash on Pickup
 
-Version 3.0.1 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v3 · by My Zen Cart Host (dbltoe)
+Version 3.0.1 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
 
 Lets a customer order online and pay cash when they pick the order up. It's offered only when they choose Store Pickup shipping, on the standard checkout and on One Page Checkout.
 
@@ -86,8 +86,8 @@ The download's `docs` folder has more on installing, the settings, customizing t
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 3.0.1 moves the plugin to the GNU General Public License, version 3, and replaces the old HTML readme with this guide, opened from the ReadMe button in Plugin Manager.
+See `CHANGELOG.md`. Version 3.0.1 replaces the old HTML readme with this guide, opened from the ReadMe button in Plugin Manager.
 
 ## License
 
-Cash on Pickup is free software under the GNU General Public License, version 3 (https://www.gnu.org/licenses/gpl-3.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
+Cash on Pickup is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
