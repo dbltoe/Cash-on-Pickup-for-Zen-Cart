@@ -84,6 +84,13 @@ Support is in the forum thread (https://www.zen-cart.com/threads/207082?page=1#p
 
 The download's `docs` folder has more on installing, the settings, customizing the wording and compatibility.
 
+## Donations
+
+This plugin is free. If it has saved you time or money, a donation is always welcome.
+
+- Donate to JEANDRET, who maintains this plugin: https://myzencartzone.com/index.php?main_page=page&id=215
+- Donate to Zen Cart, the free, open-source software this plugin runs on: https://www.zen-cart.com/donate
+
 ## Changelog
 
 See `CHANGELOG.md`. Version 3.0.1 replaces the old HTML readme with this guide, opened from the ReadMe button in Plugin Manager.
