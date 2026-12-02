@@ -89,7 +89,7 @@ return [
         . 'Store Pickup shipping, on the standard checkout and on One Page Checkout. '
         . 'Install it here, then enable and configure it under Modules &gt; Payment.'
         . $copLinks,
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     'pluginId' => 1242,
     'zcVersions' => ['v158', 'v200', 'v210', 'v220', 'v230', 'v300'],
     'changelog' => 'changelog.txt',
