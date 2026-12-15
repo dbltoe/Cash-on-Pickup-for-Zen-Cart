@@ -1,5 +1,14 @@
 # Changelog
 
+## v3.0.2 (unreleased)
+
+- **Disable works on Zen Cart 1.5.8 through 2.1.x.** Disabling the plugin in Plugin Manager left Cash on Pickup at checkout there, because the bridge file loaded the module whether or not the plugin was enabled. It now hands off only to the version Plugin Manager has enabled, as Zen Cart 2.2.0 and later do. While the plugin is disabled, Modules > Payment shows it as not enabled.
+- After Enable, open Modules > Payment once so Zen Cart lists the module as installed again. The guide now says so.
+- The module's code carries the earlier copyright notices again (Zen4All, the Zen Cart Development Team and osCommerce), and the guide credits the module's earlier authors.
+- The manifest lists the 2.0.1, 2.2.1 and 2.2.2 releases as well.
+
+Upgrading from v3.0.0 or v3.0.1: put the v3.0.2 folder beside the old one and click **Upgrade** in Modules > Plugin Manager. Your settings are kept. On Zen Cart 1.5.8 through 2.1.x, also replace the two bridge files with the ones in `for_zen_cart_1.5.8_to_2.1.x`; the old ones keep working, but Disable won't take Cash on Pickup off the checkout until they're replaced.
+
 ## v3.0.1 (2026-12-02)
 
 - **readme.html is replaced by README.md.** The ReadMe button in Plugin Manager opens it inside the admin, for superusers only, in its own window (`index.php?cmd=cash_on_pickup_readme`); it is no longer a public file under `zc_plugins/`. The same README.md is at the root of the download.

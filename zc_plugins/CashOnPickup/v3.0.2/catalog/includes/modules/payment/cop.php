@@ -8,6 +8,9 @@
  * payment module's.
  *
  * @package  CashOnPickup
+ * @copyright Copyright 2016 Zen4All
+ * @copyright Portions Copyright 2003-2018 Zen Cart Development Team
+ * @copyright Portions Copyright 2003 osCommerce
  * @license  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html GNU General Public License v2.0
  */
 

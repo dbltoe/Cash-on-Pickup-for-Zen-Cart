@@ -29,6 +29,7 @@ The Plugin Manager refuses the install and names the files if any are still ther
 
 - **Remove** under Modules > Payment takes it off your checkout and deletes its settings. The plugin stays.
 - **Uninstall** in the Plugin Manager does the same if you haven't already.
+- **Disable** in the Plugin Manager takes it off your checkout and keeps its settings. After you **Enable** it again, open Modules > Payment once so Zen Cart lists it as installed again; until then it isn't offered at checkout.
 - To take it off the server, use the Plugin Manager's Clean Up or delete `zc_plugins/CashOnPickup`, and delete the two bridge files if you uploaded them.
 
 Past orders keep Cash on Pickup as their payment method.

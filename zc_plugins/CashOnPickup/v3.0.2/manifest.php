@@ -82,7 +82,7 @@ $copLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v3.0.1',
+    'pluginVersion' => 'v3.0.2',
     'pluginName' => 'Cash on Pickup',
     'pluginDescription' =>
         'Lets customers pay cash when they pick up their order. It shows at checkout only when they choose '
@@ -91,7 +91,7 @@ return [
         . $copLinks,
     'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     'pluginId' => 1242,
-    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.0.1', 'v2.1.0', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $copGithubUrl,
     'pluginGroups' => [],

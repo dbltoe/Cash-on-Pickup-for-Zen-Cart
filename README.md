@@ -1,6 +1,6 @@
 # Cash on Pickup
 
-Version 3.0.1 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 3.0.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Lets a customer order online and pay cash when they pick the order up. It's offered only when they choose Store Pickup shipping, on the standard checkout and on One Page Checkout.
 
@@ -17,7 +17,7 @@ The module takes no payment itself. The order comes through with Cash on Pickup 
 
 ## Installing
 
-1. Upload the `zc_plugins` folder from the package to your store's main folder. The plugin lands at `zc_plugins/CashOnPickup/v3.0.1/`.
+1. Upload the `zc_plugins` folder from the package to your store's main folder. The plugin lands at `zc_plugins/CashOnPickup/v3.0.2/`.
 2. **On Zen Cart 1.5.8 through 2.1.x only,** also upload the `includes` folder from the package's `for_zen_cart_1.5.8_to_2.1.x` folder. Those two bridge files are how those releases find the module. The Plugin Manager tells you if they're missing.
 3. Go to Modules > Plugin Manager, select **Cash on Pickup** and click Install.
 4. Click the **Settings** button in its panel, or go to Modules > Payment and select Cash on Pickup. Click Install and set it up.
@@ -68,12 +68,14 @@ One Page Checkout changes the shipping method without rebuilding the payment lis
 | It doesn't show at checkout | Check the five conditions under Settings. Most often Store Pickup isn't enabled, or isn't the selected shipping method. |
 | Plugin Manager refuses the install | Its message names what's missing or what's in the way. See Moving from v2.0.0 or earlier. |
 | A log entry saying `Creation of dynamic property cop::$_check is deprecated` | That's v2.0.0 on PHP 8.2 or later, and it's harmless. It shows even after you click Remove, because Remove keeps the files. Version 3.0.0 and later fix it. |
+| Under Modules > Payment, a title saying the plugin is not enabled (Zen Cart 1.5.8 through 2.1.x) | Install or enable Cash on Pickup in Modules > Plugin Manager, then open Modules > Payment again. |
 | Under Modules > Payment, a title saying the plugin folder is missing | The bridge files are there but `zc_plugins/CashOnPickup` isn't. Put the folder back or delete the two files the title names. |
 
 ## Removing and uninstalling
 
 - **Remove** under Modules > Payment takes it off your checkout and deletes its settings. The plugin stays, so you can install it again.
 - **Uninstall** in the Plugin Manager does the same if you haven't already.
+- **Disable** in the Plugin Manager takes it off your checkout and keeps its settings. After you **Enable** it again, open Modules > Payment once so Zen Cart lists it as installed again; until then it isn't offered at checkout.
 - To take it off the server after that, use the Plugin Manager's Clean Up, or delete the `zc_plugins/CashOnPickup` folder. If you uploaded the bridge files, delete those two as well.
 
 Past orders aren't touched. They keep Cash on Pickup as their payment method.
@@ -93,8 +95,10 @@ This plugin is free. If it has saved you time or money, a donation is always wel
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 3.0.1 replaces the old HTML readme with this guide, opened from the ReadMe button in Plugin Manager.
+See `CHANGELOG.md`. Version 3.0.2 makes Disable in Plugin Manager take Cash on Pickup off the checkout on Zen Cart 1.5.8 through 2.1.x too. Those stores need the two new bridge files.
 
 ## License
 
 Cash on Pickup is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026 myZenCartZone.com (dbltoe).
+
+Cash on Pickup grew out of the module first written by Stephen Hewitson and updated by Design75 (Zen4All). Zen4All's copyright notice is kept in the module's code.

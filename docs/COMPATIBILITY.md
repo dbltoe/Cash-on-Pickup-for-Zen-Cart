@@ -17,6 +17,8 @@ Each run below was a full pass on a real store: the v2.0.0 package installed, v3
 
 One Page Checkout 2.6.3 was tested on Zen Cart 2.2.2 and PHP 8.2 in a browser, through to placed orders: one by a customer with an account, and one by a guest with Allow Guest Checkout on. With it off, the guest never saw Cash on Pickup.
 
+Version 3.0.2's Disable fix was tested by upgrading from the released 3.0.1 on all six release branches, with Disable, Enable and a placed order on each, and on 1.5.8a, 2.0.1 and 2.1.0 at both ends of their PHP ranges.
+
 It was also run on Linux, on a CloudLinux server with PHP 8.4, MariaDB 10.5, Zen Cart 2.2.2 and One Page Checkout 2.7.0: the refusal, Install, the guest switch both ways and the refresh in a browser as far as the Confirm step, and Uninstall. Every file also lints clean there on PHP 7.4 through 8.5.
 
 The automated checks also run on every PHP from 7.4 through 8.5.
