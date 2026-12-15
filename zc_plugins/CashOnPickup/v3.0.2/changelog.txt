@@ -1,6 +1,7 @@
 Cash on Pickup
 
 v3.0.2
+Released 2026-12-14.
 - Disable in Plugin Manager now takes Cash on Pickup off the checkout on Zen Cart 1.5.8 through 2.1.x too. Replace the two bridge files there.
 - After Enable, open Modules > Payment once so it's listed as installed again.
 - The earlier copyright notices are back in the module's code, and the guide credits the module's earlier authors.

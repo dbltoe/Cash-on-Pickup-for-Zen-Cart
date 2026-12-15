@@ -1,6 +1,6 @@
 # Changelog
 
-## v3.0.2 (unreleased)
+## v3.0.2 (2026-12-14)
 
 - **Disable works on Zen Cart 1.5.8 through 2.1.x.** Disabling the plugin in Plugin Manager left Cash on Pickup at checkout there, because the bridge file loaded the module whether or not the plugin was enabled. It now hands off only to the version Plugin Manager has enabled, as Zen Cart 2.2.0 and later do. While the plugin is disabled, Modules > Payment shows it as not enabled.
 - After Enable, open Modules > Payment once so Zen Cart lists the module as installed again. The guide now says so.
