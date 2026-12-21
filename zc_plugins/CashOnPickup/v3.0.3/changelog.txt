@@ -1,5 +1,9 @@
 Cash on Pickup
 
+v3.0.3
+Released 2026-12-20.
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions. No other changes.
+
 v3.0.2
 Released 2026-12-14.
 - Disable in Plugin Manager now takes Cash on Pickup off the checkout on Zen Cart 1.5.8 through 2.1.x too. Replace the two bridge files there.

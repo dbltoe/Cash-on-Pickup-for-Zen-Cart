@@ -1,6 +1,6 @@
 # Cash on Pickup
 
-Version 3.0.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 3.0.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Lets a customer order online and pay cash when they pick the order up. It's offered only when they choose Store Pickup shipping, on the standard checkout and on One Page Checkout.
 
@@ -17,7 +17,7 @@ The module takes no payment itself. The order comes through with Cash on Pickup 
 
 ## Installing
 
-1. Upload the `zc_plugins` folder from the package to your store's main folder. The plugin lands at `zc_plugins/CashOnPickup/v3.0.2/`.
+1. Upload the `zc_plugins` folder from the package to your store's main folder. The plugin lands at `zc_plugins/CashOnPickup/v3.0.3/`.
 2. **On Zen Cart 1.5.8 through 2.1.x only,** also upload the `includes` folder from the package's `for_zen_cart_1.5.8_to_2.1.x` folder. Those two bridge files are how those releases find the module. The Plugin Manager tells you if they're missing.
 3. Go to Modules > Plugin Manager, select **Cash on Pickup** and click Install.
 4. Click the **Settings** button in its panel, or go to Modules > Payment and select Cash on Pickup. Click Install and set it up.
@@ -95,7 +95,7 @@ This plugin is free. If it has saved you time or money, a donation is always wel
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 3.0.2 makes Disable in Plugin Manager take Cash on Pickup off the checkout on Zen Cart 1.5.8 through 2.1.x too. Those stores need the two new bridge files.
+See `CHANGELOG.md`. Version 3.0.3 adds Zen Cart 2.0.2, 2.1.1 and 2.2.3 to the manifest's list of supported versions, with no other changes. Version 3.0.2 made Disable in Plugin Manager take Cash on Pickup off the checkout on Zen Cart 1.5.8 through 2.1.x too. Those stores need the two bridge files from 3.0.2 or later.
 
 ## License
 

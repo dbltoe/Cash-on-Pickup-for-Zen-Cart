@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.0.3 (2026-12-20)
+
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions. No other changes.
+
+Upgrading from v3.0.0, v3.0.1 or v3.0.2: put the v3.0.3 folder beside the old one and click **Upgrade** in Modules > Plugin Manager. Your settings are kept. The bridge files for Zen Cart 1.5.8 through 2.1.x are the same as in v3.0.2, so the ones from v3.0.2 can stay. If the store still has the bridge files from v3.0.0 or v3.0.1, replace them with the ones in `for_zen_cart_1.5.8_to_2.1.x`; the old ones keep working, but Disable won't take Cash on Pickup off the checkout until they're replaced.
+
 ## v3.0.2 (2026-12-14)
 
 - **Disable works on Zen Cart 1.5.8 through 2.1.x.** Disabling the plugin in Plugin Manager left Cash on Pickup at checkout there, because the bridge file loaded the module whether or not the plugin was enabled. It now hands off only to the version Plugin Manager has enabled, as Zen Cart 2.2.0 and later do. While the plugin is disabled, Modules > Payment shows it as not enabled.
